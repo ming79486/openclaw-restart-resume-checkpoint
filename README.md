@@ -1,3 +1,5 @@
+[中文说明](README-zh-CN.md) | English
+
 # openclaw-restart-resume-checkpoint
 
 A restart-safe OpenClaw internal hook for preserving conversation checkpoints and resuming bounded workflows after a Gateway restart.
